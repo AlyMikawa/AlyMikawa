@@ -11,14 +11,14 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - name: Generate history
+      - uses: actions/checkout@v5
+      - name: Generate History
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USER: AlyMikawa
+          GH_USER: ${{ github.repository_owner }}
         run: |
           python3 - << 'EOF'
-          import os, urllib.request, json
+          import os, urllib.request, urllib.error, json, sys
 
           user = os.environ["GH_USER"]
           token = os.environ["GH_TOKEN"]
@@ -46,12 +46,22 @@ jobs:
               headers={
                   "Authorization": f"bearer {token}",
                   "Content-Type": "application/json",
+                  "User-Agent": "github-actions-contrib-svg",
               },
           )
-          res = json.loads(urllib.request.urlopen(req).read().decode())
+
+          try:
+              res = json.loads(urllib.request.urlopen(req).read().decode())
+          except urllib.error.HTTPError as e:
+              print("Erro HTTP:", e.code, e.read().decode())
+              sys.exit(1)
+
+          if "errors" in res:
+              print("Erro GraphQL:", res["errors"])
+              sys.exit(1)
+
           weeks = res["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
 
-          # Paleta dark no fundo preto puro (#000000)
           palette = {
               "#ebedf0": "#161b22",
               "#9be9a8": "#0e4429",
@@ -80,6 +90,7 @@ jobs:
 
           with open("contrib.svg", "w") as f:
               f.write(svg)
+          print(f"SVG gerado com sucesso para {user}!")
           EOF
 
       - name: Save
