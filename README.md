@@ -1,8 +1,10 @@
 <div align="center">
 
 <img src="./piano_banner.svg" alt="Piano Banner" width="100%" />
-## Hello world!
+Bad Apple
 
+
+## Hello world!
 <p align="center">
   <img src="./contrib.svg" alt="GitHub Metrics" width="100%" />
 </p>
@@ -13,11 +15,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua" />
-  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C" height="38" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=ffffff" height="38" alt="Rust" />
+  <img src="https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=58a6ff" height="38" alt="Lua" />
+  <img src="https://img.shields.io/badge/OpenGL-000000?style=for-the-badge&logo=opengl&logoColor=5586A4" height="38" alt="OpenGL" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" height="38" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwNzhENiI+PHBhdGggZD0iTTAgMy40NDlMOS43NSAyLjF2OS40NUgwem0xMC45NDktMS41MDIgMTMuMDUxLTEuOVYxMS41NUgxMC45NXpNMCAxMi40NWg5Ljc1djkuNDUxTDAgMjAuNTV6bTEwLjk1IDBIMjRWMjRsLTEzLjA1LTEuODV6Ii8+PC9zdmc+" height="38" alt="Windows" />
+  <img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzUzOTFGRSI+PHBhdGggZD0iTTIuNjYgM0gyMi44Yy45IDAgMS40LjcgMS4xIDEuNmwtMy42IDE0LjhjLS4yLjktMS4xIDEuNi0yIDEuNkgyLjJjLS45IDAtMS40LS43LTEuMS0xLjZsMy42LTE0LjhDNC45IDMuNyA1LjggMyA2LjcgM3ptNC41IDQuNEw1LjkgOC43bDQuMiAzLjMtNS44IDMuMyAxLjIgMS4zIDcuNi00LjItNi01em01LjQgOC4yaDUuMnYtMS44aC01LjJ2MS44eiIvPjwvc3ZnPg==" height="38" alt="PowerShell" />
 </p>
 
 </div>
